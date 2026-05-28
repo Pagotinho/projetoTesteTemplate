@@ -5,20 +5,20 @@ import { useNavigate } from 'react-router-dom'
 
 
 function Home() {
-    const{ usuario } = useContext(GlobalContext)
+    const{ usuario, anoDaCopa, jogadorDoDia, setJogadorDoDia } = useContext(GlobalContext)
     const navigate = useNavigate()
 
-    function testarNavigate(){
-        navigate('/pagina3')
-    }
+
   return (
     <div className='container-home'>
         <Navbar />
-        <h1>Home/demo</h1>
+        <h1>Copa do Mundo</h1>
         <p>Usuário: {usuario}</p>
-        <button onClick={testarNavigate}>Testar navigate</button>
+        <p>Copa do Mundo {anoDaCopa}</p>
     </div>
+    
+    
   )
-}
+  }
 
 export default Home
